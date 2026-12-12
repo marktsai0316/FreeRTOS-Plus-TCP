@@ -44,7 +44,7 @@
 
 /* Thread-safe circular buffers are being used to pass data to and from the PCAP
  * access functions. */
-#include "Win32-Extensions.h"
+//mark #include "Win32-Extensions.h"
 #include "FreeRTOS_Stream_Buffer.h"
 
 
